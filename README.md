@@ -20,7 +20,7 @@ Then open Codex and trust the plugin's hooks with `/hooks`: Codex skips untruste
 Connect the folder with a device key: in Uniworks, open the Space › Connections, press **Connect a device** and run
 the line it shows in the folder, with Codex as the client:
 
-    npx @uniworks/wsync-cli@latest connect XXXX-XXXX --client codex
+    npx uniworks@latest connect XXXX-XXXX --client codex
 
 It links the folder and registers `[mcp_servers.uniworks]` in `~/.codex/config.toml`; the key stays in wsync's own
 config and is read by a helper, never written to Codex's config.

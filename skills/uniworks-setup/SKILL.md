@@ -18,9 +18,9 @@ session Codex may still be starting the server ("startup still pending"): try on
 - **No**, or the session-start context says the key was refused. Connect this folder with a device key: in
   Uniworks, open the Space › Connections and press **Connect a device**. Then the person runs the line it shows,
   here in this folder, with Codex as the client:
-  `npx @uniworks/wsync-cli@latest connect XXXX-XXXX --client codex`. It links this folder and registers
+  `npx uniworks@latest connect XXXX-XXXX --client codex`. It links this folder and registers
   `[mcp_servers.uniworks]` in `~/.codex/config.toml`; the key stays in wsync's own config, read by a helper.
-  `npx @uniworks/wsync-cli@latest status` shows the link and the registration per client.
+  `npx uniworks@latest status` shows the link and the registration per client.
 
   Then start a new Codex session in this folder and run this skill again. If the tools are still missing, report
   it and skip to step 6.
