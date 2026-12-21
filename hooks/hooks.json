@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [{ "type": "command", "command": "node \"${PLUGIN_ROOT}/hooks/session-start.mjs\"", "timeout": 5 }]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "matcher": "apply_patch|Edit|Write",
+        "hooks": [{ "type": "command", "command": "node \"${PLUGIN_ROOT}/hooks/guard.mjs\" protect-project-config", "timeout": 5 }]
+      },
+      {
+        "matcher": "Bash|shell|exec_command|local_shell",
+        "hooks": [{ "type": "command", "command": "node \"${PLUGIN_ROOT}/hooks/guard.mjs\" no-ai-trace", "timeout": 5 }]
+      }
+    ]
+  }
+}

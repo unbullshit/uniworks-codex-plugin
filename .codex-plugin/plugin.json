@@ -1,0 +1,20 @@
+{
+  "name": "uniworks",
+  "version": "0.1.0",
+  "description": "Uniworks for Codex: puts the team rules and skill list into every session from the folder's device key, and readies a project with the uniworks-setup skill. Two optional guards (protect-project-config, no-ai-trace) are off until switched on in ~/.uniworks/plugin.json.",
+  "author": { "name": "Uniworks", "url": "https://uniworks.cloud" },
+  "homepage": "https://uniworks.cloud",
+  "keywords": ["uniworks", "mcp", "work-context"],
+  "skills": "./skills/",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Uniworks",
+    "shortDescription": "Team rules, skills and work context from Uniworks",
+    "longDescription": "Loads the team rules and skill list of the Uniworks Space this folder is connected to at every session start, and checks the connection, workstream, memories, expected servers, guards and hook trust with the uniworks-setup skill.",
+    "developerName": "Uniworks",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://uniworks.cloud",
+    "defaultPrompt": ["Set up this project for Uniworks"]
+  }
+}
