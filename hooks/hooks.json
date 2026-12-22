@@ -1,6 +1,27 @@
 {
   "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/hooks/prompt.mjs\" codex plugin",
+            "async": true,
+            "timeout": 2
+          }
+        ]
+      }
+    ],
     "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"${PLUGIN_ROOT}/hooks/prompt.mjs\" codex plugin",
+            "timeout": 2
+          }
+        ]
+      },
       {
         "hooks": [{ "type": "command", "command": "node \"${PLUGIN_ROOT}/hooks/session-start.mjs\"", "timeout": 5 }]
       }

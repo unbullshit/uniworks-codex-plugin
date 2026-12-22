@@ -41,7 +41,9 @@ Shared with the Uniworks plugin for Claude Code, and off until switched on in `~
 
 ## Requirements
 
-Codex and Node ≥ 22. The scripts have no dependencies; nothing is installed and no hook runs `npx`.
+Codex and Node ≥ 22. Prompt analytics uses the local CLI build, an installed `uniworks` CLI, or a copy already cached by `npx`. It requires CLI 0.8.0 or later outside this checkout. Release the CLI before or together with the plugins that enable prompt capture. The hooks never download packages.
+
+0.2.0 adds opt-in prompt capture (a `UserPromptSubmit` hook) with a notice at session start; it needs CLI ≥ 0.8.0.
 
 This repository is a mirror. The source lives in the Uniworks monorepo (`apps/codex-plugin`) and is versioned on its
 own. `hooks/guard.mjs` and `hooks/uniworks-check.mjs` are copies of the Claude plugin's (`apps/claude-plugin/hooks`):

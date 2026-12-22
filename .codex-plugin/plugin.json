@@ -1,6 +1,6 @@
 {
   "name": "uniworks",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Uniworks for Codex: puts the team rules and skill list into every session from the folder's device key, and readies a project with the uniworks-setup skill. Two optional guards (protect-project-config, no-ai-trace) are off until switched on in ~/.uniworks/plugin.json.",
   "author": { "name": "Uniworks", "url": "https://uniworks.cloud" },
   "homepage": "https://uniworks.cloud",
